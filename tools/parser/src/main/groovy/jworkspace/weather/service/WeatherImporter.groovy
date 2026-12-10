@@ -51,7 +51,7 @@ class WeatherImporter {
                 "27612.01.02.2023.01.02.2024.1.0.0.en.unic.00000000.csv",
                 "27612.01.02.2024.01.02.2025.1.0.0.en.unic.00000000.csv",
                 "27612.01.02.2025.01.02.2026.1.0.0.en.unic.00000000.csv",
-                "27612.01.02.2026.04.07.2026.1.0.0.en.unic.00000000.csv"
+                "27612.01.02.2026.09.12.2026.1.0.0.en.unic.00000000.csv"
         ]
 
         StatelessSession statelessSession = session.getSessionFactory().openStatelessSession()

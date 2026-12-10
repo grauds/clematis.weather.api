@@ -136,15 +136,11 @@ openApi {
 }
 
 // ------------ JaCoCo configuration  ---------
-
-tasks.named('test') {
-    useJUnitPlatform()
-}
-
 test {
     outputs.dir snippetsDir
     useJUnitPlatform()
     testLogging.showStandardStreams = true
+
     finalizedBy jacocoTestReport
     jacoco {
         destinationFile = file("jacoco/jacocoTest.exec")

@@ -43,7 +43,7 @@ import org.junit.jupiter.api.Test;
  */
 public class ImportPipelineTest {
 
-    private static final int TEST_DATA_SIZE = 70582;
+    private static final int TEST_DATA_SIZE = 89429;
 
     private static SessionFactory sessionFactory;
 
